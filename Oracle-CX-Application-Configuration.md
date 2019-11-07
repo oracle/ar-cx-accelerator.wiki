@@ -1,0 +1,1 @@
+Documentation that describes how to configure the Oracle SaaS applications (B2C Service, B2B Service, IoT, etc.) is provided on [Oracle Tech Net](https://download.oracle.com/otndocs/ARAccelerator/topicrefs/c_oracle_iot_cloud_service.html).  Please reference those documents for instructions to configure the applications with the assets provided in this accelerator.
